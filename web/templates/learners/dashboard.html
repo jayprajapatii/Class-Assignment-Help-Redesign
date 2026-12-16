@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Learner Panel{% endblock %}
+{% block content %}
+<h1>Learner Dashboard</h1>
+<div class="panel">
+  <p>Welcome, {{ user.get_username }}.</p>
+  <p>This is the authenticated learner area. Add approved learner features after the client confirms the workflow and data fields.</p>
+</div>
+{% endblock %}

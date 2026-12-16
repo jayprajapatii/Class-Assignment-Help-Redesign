@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Home | Class Assignment Help{% endblock %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">Learning support platform</p>
+  <h1>Class Assignment Help</h1>
+  <p>A starting point for the public website, learner panel, enquiries, and administration.</p>
+  <a class="button" href="{% url 'enquiry-create' %}">Send an enquiry</a>
+</section>
+<section class="grid">
+  <article class="panel"><h2>Public Website</h2><p>Public landing page and enquiry form.</p></article>
+  <article class="panel"><h2>User Panel</h2><p>Sign in to access the learner dashboard.</p></article>
+  <article class="panel"><h2>Administration</h2><p>Staff members can review enquiry totals and recent submissions.</p></article>
+</section>
+{% endblock %}
